@@ -13,3 +13,8 @@ async def root():
 @app.get("/items")
 async def list_items():
     return {"items": [{"id": 1, "name": "Widget"}, {"id": 2, "name": "Gadget"}]}
+
+
+@app.get("/health")
+async def health():
+    return {"status": "ok"}
